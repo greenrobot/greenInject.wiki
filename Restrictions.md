@@ -3,6 +3,7 @@ greenInject is a very young project and has a focused scope. It is not a full-bl
 # Future Plans
 The following features are already in the queue:
 
+* Parent classes are currently ignored for injection
 * More resource types to inject (String/Int Arrays, Colors, Animations Dimensions, ...)
 * Inject system service
 * Inject custom services
