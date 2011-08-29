@@ -22,6 +22,6 @@ Let's look at an example:
 	}
 As you see, you trigger the injection explicitly. The advantage of this approach is that you can use the standard Activity class hierarchy. Also, you have full control about the injection timing.
 
-There's more to greenInject: @OnClick annotations and @Value bindings.
+There's more to greenInject: @[[OnClick]] annotations and @[[Value]] bindings.
 
 To get started, [download](https://github.com/greenrobot/greenInject/downloads) the run time library, or get the [source](https://github.com/greenrobot/greenInject). The source includes a unit test project, which is a good starting point to see how to use greenInject.
