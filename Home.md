@@ -24,4 +24,4 @@ As you see, you trigger the injection explicitly. The advantage of this approach
 
 There's more to greenInject: @OnClick annotations and @Value bindings.
 
-To get started, [download](https://github.com/greenrobot/greenInject/downloads) the run time library, or get the [source](https://github.com/greenrobot/greenInject).
+To get started, [download](https://github.com/greenrobot/greenInject/downloads) the run time library, or get the [source](https://github.com/greenrobot/greenInject). The source includes a unit test project, which is a good starting point to see how to use greenInject.
