@@ -9,7 +9,7 @@ Let's look at an example:
 		@InjectResource(id = R.drawable.icon)
 		Bitmap iconBitmap;
 		 
-		@Extra(key = "color")
+		@InjectExtra(key = "color")
 		String color;
 
 		@Override
