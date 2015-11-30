@@ -1,4 +1,4 @@
-greenInject simplifies Android development by injecting various resources into your classes automatically. An typical example is that you need views, or the values of EditText views in your Activity. All you have to do is to annotate your fields and trigger injection. Say goodbye to boring boilerplate code. In a way, greenInject is RoboGuice without Guice. It allows you the cool injection syntax without using the big IOC framework Guice. Guice is awesome, but it might be just too large for your Android project: the jars for RoboGuice plus Guice are >500 KByte, while greenInject is currently less than 20 KByte. It's likely that your app becomes smaller when using greenInject consistently because you need less code.
+greenInject simplifies Android development by injecting various resources into your classes automatically. A typical example is that you need views, or the values of EditText views in your Activity. All you have to do is to annotate your fields and trigger injection. Say goodbye to boring boilerplate code. In a way, greenInject is RoboGuice without Guice. It gives you the cool injection syntax without using the big IOC framework Guice. Guice is awesome, but it might be just too large for your Android project: the jars for RoboGuice plus Guice are >500 KByte, while greenInject is currently less than 20 KByte. It's likely that your app becomes smaller when using greenInject consistently because you need less code.
 
 Let's look at an example:
 
@@ -20,7 +20,8 @@ Let's look at an example:
 			// textView, iconBitmap, and color are available now
 		}
 	}
-As you see, you trigger the injection explicitly. The advantage of this approach is that you can use the standard Activity class hierarchy. Also, you have full control about the injection timing.
+
+As you can see, injection is triggered explicitly. The advantage of this approach is that you can use the standard Activity class hierarchy. Also, you have full control about the injection timing.
 
 There's more to greenInject: @[[OnClick]] annotations and @[[Value]] bindings.
 
